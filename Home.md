@@ -1,5 +1,5 @@
+# POOL42 NOVEMBER 2022
 Welcome to the piscina42Nov22 wiki!
-# INDEX
 
 ## SHELL00
 ## SHELL01
