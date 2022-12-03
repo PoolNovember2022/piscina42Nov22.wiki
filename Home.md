@@ -1,7 +1,7 @@
 # POOL42 NOVEMBER 2022
 Welcome to the piscina42Nov22 wiki!
 
-## SHELL00[SHELL01](https://github.com/PoolNovember2022/piscina42Nov22/wiki/SHELL01)
+## SHELL01](https://github.com/PoolNovember2022/piscina42Nov22/wiki/SHELL01)
 ## SHELL01
 ## C00
 ## C01
