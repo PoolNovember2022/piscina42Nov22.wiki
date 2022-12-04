@@ -21,6 +21,12 @@
 * These output can be use to create the file that has been changed.
 * Check this link for more information. [ here.](https://www.pair.com/support/kb/paircloud-diff-and-patch/)
 
+#### Steps
+1. Get teh diference between both files **a** and **b**.
+```
+$diff a b > sw.diff
+```
+
 
 
 
