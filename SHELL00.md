@@ -64,13 +64,14 @@ find . -type f -name "#*#" -print -delete -or -type f -name "*~" -print -delete
 2. **$vim ft_magic**. 
 ```
 41			string 42			42 file
+!:mine test/42file
 ```
 ```
-41 string 42 magic 42 number found`
-└┬┘└─┬──┘ └──┬───┘ └──────┬──────┘
- │   │       │            └─── Message
- │   │       └──────────────── Test
- │   └──────────────────────── Type
+41  string  42   42 file
+└┬┘ └─┬──┘ └─┬┘ └──┬───┘
+ │    │      │     └────────── Message
+ │    │      └──────────────── Test
+ │    └─────────────────────── Type
  └──────────────────────────── Offset
 ```
 3. Create a file to check if the magic file would works properly. It is possible do it whit python. 
