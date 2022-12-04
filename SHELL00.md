@@ -19,7 +19,7 @@
 * Furthermore, there is a folder named **resources** with two files in it: **a** and **b**. Those files are needed in order to finish the exercise.
 * The reason to work with those commands is to become familiar with them in order to check the files and see all the possible changes there have. Those changes are organized in a file created with the output of the diff command.
 * These output can be use to create the file that has been changed.
-* [There is a good explanation here.](https://www.pair.com/support/kb/paircloud-diff-and-patch/)
+* Check this link for more information. [ here.](https://www.pair.com/support/kb/paircloud-diff-and-patch/)
 
 
 
