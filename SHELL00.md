@@ -1,12 +1,17 @@
 ### EX00. 
-
+#### Exercise 01 : testShell00. 
 
 
 ### EX01. 
+#### Exercise 01 : testShell00. 
 
 
 
 ### EX02. 
+#### Exercise 02 : Oh yeah, mooore...
+
+1. Simlimk. 
+2. Link. 
 
 
 
