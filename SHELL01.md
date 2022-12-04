@@ -52,7 +52,14 @@ $find . -type f -name "*.sh" -exec basename -s .sh {} \;
 ### EX03. 
 #### Exercise 03 : count_files
 
+* Write a command line that counts and displays the number of regular files and directories in the current directory and all its subdirectories. It should include ".", the starting directory.
 
+1. Create and edit the file **count_files.sh**. 
+2. Edit the file. 
+```
+!# /bin/sh
+find . | wc -l | tr -d " "
+```
 
 ### EX04. 
 #### Exercise 04 : MAC. 
