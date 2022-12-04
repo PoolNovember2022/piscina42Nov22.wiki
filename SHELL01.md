@@ -204,7 +204,7 @@ Finally whit the calculator stdout we can translate the result using the tr func
 
 #### Checking the script. 
 ```
-FT_NBR1='\'"'"'?"\"'"'"'\' FT_NBR2=rcrdmddd ./add_chelou.sh
+$FT_NBR1='\'"'"'?"\"'"'"'\' FT_NBR2=rcrdmddd ./add_chelou.sh
 ```
 
 * [Solution](https://github.com/PoolNovember2022/piscina42Nov22/blob/main/shell01/ex08/add_chelou.sh)
