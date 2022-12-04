@@ -91,5 +91,6 @@ $file -C -m ft_magic
 $file -m ft_magic.mgc *
 ```
 7. On the other hand , if the mime type is used, the **42fileIS** will be printed in the terminal.
+```
 $file --mime-type -m ft_magic.mgc
 ```
