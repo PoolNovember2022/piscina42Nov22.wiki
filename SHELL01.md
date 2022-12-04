@@ -63,6 +63,7 @@ find . | wc -l | tr -d " "
 
 ### EX04. 
 #### Exercise 04 : MAC. 
+* Write a command line that displays your machine’s MAC addresses. Each address must be followed by a line break.
 
 
 
