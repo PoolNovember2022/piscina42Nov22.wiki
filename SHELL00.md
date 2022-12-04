@@ -64,7 +64,7 @@ find . -type f -name "#*#" -print -delete -or -type f -name "*~" -print -delete
 2. **$vim ft_magic**. 
 ```
 41			string 42			42 file
-!:mine test/42file
+!:mine test/42fileIS
 ```
 ```
 41  string  42   42 file
@@ -86,7 +86,10 @@ $file -m ft_magic testing_magic
 ```
 $file -C -m ft_magic
 ```
-6. And then use the compile file **ft_magic.mgc** to search all the files with the same characteristics.
+6. And then use the compile file **ft_magic.mgc** to search all the files with the same characteristics. This command will show the test **42 file** if a specific file is found.
 ```
 $file -m ft_magic.mgc *
+```
+7. On the other hand , if the mime type is used, the **42fileIS** will be printed in the terminal.
+$file --mime-type -m ft_magic.mgc
 ```
