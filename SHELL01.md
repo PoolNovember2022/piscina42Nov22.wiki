@@ -16,6 +16,8 @@ id -G -n $FT_USER | tr " " "," | tr -d "\n"
 
 ### EX02
 
+1. Create and edit a new file named **find_sh.sh**. 
+$vim find_sh.sh.
 
 ```
 #! /bin/sh
