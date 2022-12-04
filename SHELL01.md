@@ -22,8 +22,9 @@ id -G -n $FT_USER | tr " " "," | tr -d "\n"
 * Write a command line that searches for all file names that end with ".sh" (without quotation marks) in the current directory and all its sub-directories. It should display only the file names without the .sh
 
 1. Create and edit a new file named **find_sh.sh**. 
+```
 $vim find_sh.sh.
-
+```
 ```
 #! /bin/sh
 find . -type f -name "*.sh" -exec basename {} .sh \;
