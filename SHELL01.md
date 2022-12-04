@@ -161,19 +161,27 @@ cat /etc/passwd | sed '/^#/d' | awk "NR%2==0" | awk -F ":" '{print$1}' | rev | s
 
 * Write a command line that takes numbers from variables FT_NBR1, in ’\"?! base, and FT_NBR2, in mrdoc base, and displays the sum of both in gtaio luSnemf base.
 
+1. It is need to translate all the bases in numbers. We have three bases:
+
 #### Table of bases
 
 |          Base           | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | A | B | C |
 |:-----------------------:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|          '\"?!          | ' | \ | " | ? | ! |   |   |   |   |   |   |   |   |
+|          '\\"?!         | ' | \ | " | ? | ! |   |   |   |   |   |   |   |   |
 |          mrdoc          | m | r | d | o | c |   |   |   |   |   |   |   |   |
 |      gtaio luSnemf      | g | t | a | i | o |   | l | u | S | n | e | m | f | 
 
+2. As per sample provided, we have:  
+   * FT_NBR1= \'?"\"'\  -->  which is equal to 10321201 in base 5. 
+   * FT_NBR2= rcdmddd   -->  which is equal to 14120222 in base 5. 
+3. If we add both numerical values, 10321201<sub>5</sub>+ 14120222<sub>5</sub> = 24441423<sub>5</sub>
+4. Now it is necessary to convert the value in base 5 to a number whit a different base, 13 in our case.
+5. 24441423<sub>5</sub> -->> is equal to -->> 82671<sub>13</sub>.  
+6. Finally, we need to replace the value of the numbers for the letters and get our answer: 82671<sub>13</sub> = Salut
+* [Calculadora de Base](https://www.calc.guru/es/calculators/math/base-calculator/#google_vignette)
+* [Conversor de Base](https://wims.univ-cotedazur.fr/wims/es_tool~number~baseconv.es.html)
 
-
-1. It is need to translate all the bases in numbers. We have three bases: 
-
-
+### Script
 1. Created and edit file **add_chelou.sh**.  
 2. Editing file
 ```
