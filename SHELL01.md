@@ -185,11 +185,19 @@ cat /etc/passwd | sed '/^#/d' | awk "NR%2==0" | awk -F ":" '{print$1}' | rev | s
 1. Created and edit file **add_chelou.sh**.  
 2. Editing file
 ```
+#!/bin/sh
 
-
+echo $FT_NBR1 + $FT_NBR2 | tr "'"'\\\"\?\!' 01234 | tr 'mrdoc' 01234 | sed 's/^/obase=13; ibase=5;/' | bc | tr 0123456789ABC 'gtaio luSnemf'
 ```
 
+* echo $FT_NBR1 + $FT_NBR2
+* tr "'"'\\\"\?\!' 01234. -->> Transforms ' in 0, \ in 1, " in 2, ? in 3 y ! in 4.
+* tr 'mrdoc' 01234. -->> Transforms m=0, r=1, d=2, o=3, c=4
+* sed 's/^/obase=13; ibase=5;/' -->> Instructions to use with the calculator, output base and input base. It will recive the next parameters: 
+```
+obase=13; ibase=5; 10321201 + 14120222
+```
+Finally whit the calculator stdout we can translate the result using the tr function: 
 
-
-
-
+* bc -->> Calculator
+* tr 0123456789ABC 'gtaio luSnemf' -->> Finally, whit the calculator stdout we can translate the result using the tr function. 
