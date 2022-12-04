@@ -40,6 +40,7 @@ find . -type f -name "*.sh" -exec basename {} .sh \;
              patterns and constructs. 
 * -exec utility [argument ...] {} + Same as -exec, except that ``{}'' is replaced with as many pathnames as possible for each invocation of utility.  This behaviour is similar to that of xargs(1).
 * basename, dirname -- return filename or directory portion of pathname
+* More info about the use of the find -exec [link](https://linuxhandbook.com/find-exec-command/)
 
 ### EX03. 
 #### Exercise 03 : count_files
