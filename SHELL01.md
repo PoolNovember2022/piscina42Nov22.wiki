@@ -111,8 +111,19 @@ $echo -n 42 > \"\\\?\$\*\'MaRVin\'\*\$\?\\\"
 ### EX06. 
 #### Exercise 06 : Skip
 
+* Write a command line that displays one line out of two for the command ls -l, starting from the first line. 
 
-
+1. Created and editing file **skip.sh**. 
+```
+$vim skip.sh. 
+```
+2. Edit file. 
+```
+#! /bin/sh
+ls -l | awk "NR%2==1"
+```
+NR = Count of line
+%2 = Modulo de 2
 
 ### EX07. 
 #### Exercise 07 : r_dwssap
