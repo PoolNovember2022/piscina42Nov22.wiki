@@ -12,7 +12,7 @@
 
 ### EX06. 
 
-### EX07.
+### **EX07**.
 ####  Exercise 07 : diff. 
 
 * This exercise requires the use of two shell command lines `diff` and `patch`. 
@@ -37,8 +37,9 @@ $patch a1 < sw.diff
 #### NOTE: In case we are dealing with very large files, the use of the sw.diff could be more productive and faster when we need to create a new file with the updates.
 
 
-### EX08. 
-#### Exercise 08. 
+### **EX08**. 
+#### Exercise 08 : clean. 
+
 * In a file called clean place the command line that will search for all files - in the current directory as well as in its sub-directories with a name ending by ~, or a name that start and end by #. 
 * The command line will show and erase all files found. 
 * Only one command is allowed: no ’;’ or ’&&’ or other shenanigans. 
