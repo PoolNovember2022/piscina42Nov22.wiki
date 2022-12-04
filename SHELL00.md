@@ -12,7 +12,7 @@
 
 ### EX06. 
 
-### **EX07**.
+### EX07.
 ####  Exercise 07 : diff. 
 
 * This exercise requires the use of two shell command lines `diff` and `patch`. 
@@ -37,7 +37,7 @@ $patch a1 < sw.diff
 #### NOTE: In case we are dealing with very large files, the use of the sw.diff could be more productive and faster when we need to create a new file with the updates.
 
 
-### **EX08**. 
+### EX08. 
 #### Exercise 08 : clean. 
 
 * In a file called clean place the command line that will search for all files - in the current directory as well as in its sub-directories with a name ending by ~, or a name that start and end by #. 
@@ -51,4 +51,8 @@ $vim clean.
 find . -type f \( -name "#*#" -or -name  "*~" \) -print -delete
 ```
 2. [Solution](https://github.com/PoolNovember2022/piscina42Nov22/blob/main/shell00/ex08/clean)
+
 ### EX09. 
+#### Exercise 09 : Illusions, not tricks, Michael...  
+* Create a magic file called ft_magic that will be formatted appropriately to detect files of 42 file type, built with a "42" string at the 42nd byte.
+
