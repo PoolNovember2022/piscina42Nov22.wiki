@@ -8,7 +8,21 @@
 
 ### EX04. 
 
-### EX05. 
+### EX05.
+####  Exercise 05 : GiT commit. 
+* Create a shell script that displays the ids of the last 5 commits of your git repository.
+
+1. Create a file **git_commit.sh**. 
+```
+$vim git_commit.sh
+```
+2. Edit the file. 
+```
+#! /bin/sh
+git log -5 --format="%H"
+```
+3. This will show us the last 5 id's in the repository. 
+
 
 ### EX06. 
 
