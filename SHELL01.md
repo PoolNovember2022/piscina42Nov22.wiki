@@ -3,7 +3,7 @@
 
 1. Create and edit a new file named **print_group.sh**. 
 ```
-$vim print_group.sh. 
+$vim print_group.sh
 ```
 ```
 #! /bin/sh 
