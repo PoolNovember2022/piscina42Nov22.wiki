@@ -80,4 +80,12 @@ $echo -n $(python -c 'print "@"*41 + "42') > testing_magic
 4. Now it is use the command **file** to check the file that we have just created.
 ```
 $file -m ft_magic testing_magic
-``` 
+```
+5. It is also possible to build a compiling file using our ft_magic that has been just created. 
+```
+$file -C -m ft_magic
+```
+6. And then use the compile file **ft_magic.mgc** to search all the files with the same characteristics.
+```
+$file -m ft_magic.mgc *
+```
