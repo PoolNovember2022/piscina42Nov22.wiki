@@ -14,9 +14,6 @@ id -G -n $FT_USER | tr " " "," | tr -d "\n"
 4. Once it is created and checked, we can use the scrip to find out the name of the groups in which this user is active. That is the use of the command `id`. It is also possible to find the same information with the command `group`, however it is not requested in the exercice.
 5. [Solution](https://github.com/PoolNovember2022/piscina42Nov22/blob/main/shell01/ex01/print_groups.sh). 
 
-6. [Solution](https://github.com/PoolNovember2022/piscina42Nov22/blob/main/shell01/ex02/find_sh.sh)
-
-
 
 
 ### EX02. 
@@ -44,6 +41,9 @@ find . -type f -name "*.sh" -exec basename {} .sh \;
 * -exec utility [argument ...] {} + Same as -exec, except that ``{}'' is replaced with as many pathnames as possible for each invocation of utility.  This behaviour is similar to that of xargs(1).
 * basename, dirname -- return filename or directory portion of pathname
 * More info about the use of the find -exec [link](https://linuxhandbook.com/find-exec-command/)
+
+2. [Solution](https://github.com/PoolNovember2022/piscina42Nov22/blob/main/shell01/ex02/find_sh.sh). 
+
 
 ### EX03. 
 #### Exercise 03 : count_files
