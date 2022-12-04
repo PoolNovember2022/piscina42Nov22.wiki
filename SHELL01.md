@@ -201,3 +201,5 @@ Finally whit the calculator stdout we can translate the result using the tr func
 
 * bc -->> Calculator
 * tr 0123456789ABC 'gtaio luSnemf' -->> Finally, whit the calculator stdout we can translate the result using the tr function. 
+
+* [Solution](https://github.com/PoolNovember2022/piscina42Nov22/blob/main/shell01/ex08/add_chelou.sh)
