@@ -16,6 +16,12 @@ id -G -n $FT_USER | tr " " "," | tr -d "\n"
 
 ### EX02
 
+
+```
+#! /bin/sh
+find . -type f -name "*.sh" -exec basename {} .sh \;
+```
+
 ### EX03
 
 ### EX04
