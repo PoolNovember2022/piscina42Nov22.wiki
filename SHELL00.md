@@ -16,4 +16,10 @@
 
 ### EX08
 
+1. Create and edit a new file named **clean**. 
+$vim clean.
+
+```
+find . -type f \( -name "#*#" -or -name  "*~" \) -print -delete
+```
 ### EX09
