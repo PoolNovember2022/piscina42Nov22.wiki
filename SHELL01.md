@@ -88,6 +88,9 @@ ifconfig | grep ether | awk '{print$2}'
 14:7d:da:25:79:db
 82:bd:63:65:2c:00
 ```
+* [link](https://geekland.eu/uso-del-comando-awk-en-linux-y-unix-con-ejemplos/)
+
+* [Solution](https://github.com/PoolNovember2022/piscina42Nov22/blob/main/shell01/ex02/find_sh.sh)
 
 ### EX05. 
 #### Exercise 05 : Can you create it ?
