@@ -126,6 +126,9 @@ NR = Count of line.
 
 %2 = Modulo de 2. 
 
+== 1 -> valores impares. 
+
+
 ### EX07. 
 #### Exercise 07 : r_dwssap
 
