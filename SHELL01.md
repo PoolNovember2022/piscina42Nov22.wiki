@@ -70,6 +70,8 @@ find . | wc -l | tr -d " "
 ```
 #! /bin/sh
 ifconfig | grep ether | awk '{print$2}'
+or
+$ifconfig | grep ether | tr -d '[:blank:]' | tr -d 'ether'
 ```
 
 * awk - pattern-directed scanning and processing language
