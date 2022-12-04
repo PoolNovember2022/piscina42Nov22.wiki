@@ -73,9 +73,21 @@ ifconfig | grep ether | awk '{print$2}'
 ```
 
 * awk - pattern-directed scanning and processing language
-    
-
-
+* In this case, as the ifconfig output is setup in 2 columns. 
+```
+        ether 18:7e:b9:08:7a:b6
+	ether 36:7d:da:25:79:db
+	ether 14:7d:da:25:79:db
+	ether 82:bd:63:65:2c:00
+	ether 82:bd:63:65:2c:01
+```
+* We can use the command awk {print $2} to print the second column.    
+```
+18:7e:b9:08:7a:b6
+36:7d:da:25:79:db
+14:7d:da:25:79:db
+82:bd:63:65:2c:00
+```
 
 ### EX05. 
 #### Exercise 05 : Can you create it ?
