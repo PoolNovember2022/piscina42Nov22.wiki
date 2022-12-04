@@ -15,6 +15,9 @@
 ### EX07
 
 ### EX08
+• In a file called clean place the command line that will search for all files - in the current directory as well as in its sub-directories - with a name ending by ~, or a name that start and end by #
+• The command line will show and erase all files found.
+• Only one command is allowed: no ’;’ or ’&&’ or other shenanigans.
 
 1. Create and edit a new file named **clean**. 
 $vim clean.
