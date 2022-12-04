@@ -1,9 +1,27 @@
-### [EX01](https://github.com/PoolNovember2022/piscina42Nov22/wiki/EX01)
-### [EX02](https://github.com/PoolNovember2022/piscina42Nov22/wiki/EX02)
-### [EX03](https://github.com/PoolNovember2022/piscina42Nov22/wiki/EX03)
-### [EX04](https://github.com/PoolNovember2022/piscina42Nov22/wiki/EX04)
-### [EX05](https://github.com/PoolNovember2022/piscina42Nov22/wiki/EX05)
-### [EX06](https://github.com/PoolNovember2022/piscina42Nov22/wiki/EX06)
-### [EX07](https://github.com/PoolNovember2022/piscina42Nov22/wiki/EX07)
-### [EX08](https://github.com/PoolNovember2022/piscina42Nov22/wiki/EX08)
-### [EX09](https://github.com/PoolNovember2022/piscina42Nov22/wiki/EX09)
+### EX01
+print.group.sh</p>
+
+#! /bin/sh</p>
+id -G -n $FT_USER | tr " " "," | tr -d "\n" </p>
+
+1- Create the environment variable FT_USER=demon </p>
+2- Once it is created we can use the scrip to find out the name of the groups in which this user is active. </p>
+   That is the use of the command id. It is also possible to find the same information with the command `group` </p>
+
+
+
+### EX02
+
+### EX03
+
+### EX04
+
+### EX05
+
+### EX06
+
+### EX07
+
+### EX08
+
+### EX09
