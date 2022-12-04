@@ -3,8 +3,8 @@
 $vim print_group.sh. 
 
 ```
-#! /bin/sh </p>
-id -G -n $FT_USER | tr " " "," | tr -d "\n" </p>
+#! /bin/sh</p>
+id -G -n $FT_USER | tr " " "," | tr -d "\n"</p>
 ```
 
 2. Create the environment variable FT_USER=demon. 
