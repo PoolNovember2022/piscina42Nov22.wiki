@@ -123,6 +123,7 @@ $vim skip.sh.
 ls -l | awk "NR%2==1"
 ```
 NR = Count of line. 
+
 %2 = Modulo de 2. 
 
 ### EX07. 
