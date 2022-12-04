@@ -12,8 +12,13 @@
 
 
 ### EX03. 
+#### Exercise 03 : SSH me!
 
-
+1. Generate both keys, public and private. 
+```
+$ssh-keygen -t rsa
+```
+2. Copy the **id_rsa.pub** to the folder whit the name **id_rsa_pub**. 
 
 
 ### EX04. 
