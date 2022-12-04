@@ -27,6 +27,18 @@ $vim find_sh.sh.
 #! /bin/sh
 find . -type f -name "*.sh" -exec basename {} .sh \;
 ```
+* find everything type files whit an extension of .sh. 
+* -exec utility [argument ...] ;
+             True if the program named utility returns a zero value as its exit status.  Optional
+             arguments may be passed to the utility.  The expression must be terminated by a semi-
+             colon (``;'').  If you invoke find from a shell you may need to quote the semicolon if
+             the shell would otherwise treat it as a control operator.  If the string ``{}''
+             appears anywhere in the utility name or the arguments it is replaced by the pathname
+             of the current file.  Utility will be executed from the directory from which find was
+             executed.  Utility and arguments are not subject to the further expansion of shell
+             patterns and constructs. 
+* -exec utility [argument ...] {} + Same as -exec, except that ``{}'' is replaced with as many pathnames as possible for each invocation of utility.  This behaviour is similar to that of xargs(1).
+
 
 ### EX03. 
 #### Exercise 03 : count_files
