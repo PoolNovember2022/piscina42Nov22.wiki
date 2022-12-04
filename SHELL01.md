@@ -1,5 +1,5 @@
 ### EX01
-print.group.sh</p>
+$vim print_group.sh</p>
 
 ```
 #! /bin/sh</p>
