@@ -122,8 +122,8 @@ $vim skip.sh.
 #! /bin/sh
 ls -l | awk "NR%2==1"
 ```
-NR = Count of line
-%2 = Modulo de 2
+NR = Count of line. 
+%2 = Modulo de 2. 
 
 ### EX07. 
 #### Exercise 07 : r_dwssap
