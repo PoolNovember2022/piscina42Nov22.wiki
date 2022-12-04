@@ -66,7 +66,7 @@ find . -type f -name "#*#" -print -delete -or -type f -name "*~" -print -delete
 41			string 42			42 file
 ```
 ```
-42 string 42 magic 42 number found`
+41 string 42 magic 42 number found`
 └┬┘└─┬──┘ └──┬───┘ └──────┬──────┘
  │   │       │            └─── Message
  │   │       └──────────────── Test
