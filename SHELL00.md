@@ -1,20 +1,20 @@
-### EX00
+### EX00. 
 
-### EX01
+### EX01. 
 
-### EX02
+### EX02. 
 
-### EX03
+### EX03. 
 
-### EX04
+### EX04. 
 
-### EX05
+### EX05. 
 
-### EX06
+### EX06. 
 
-### EX07
+### EX07. 
 
-### EX08
+### EX08. 
 #### Exercise 08. 
 * In a file called clean place the command line that will search for all files - in the current directory as well as in its sub-directories with a name ending by ~, or a name that start and end by #. 
 * The command line will show and erase all files found. 
