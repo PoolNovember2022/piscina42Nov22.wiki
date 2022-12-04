@@ -154,7 +154,7 @@ cat /etc/passwd | sed '/^#/d' | awk "NR%2==0" | awk -F ":" '{print$1}' | rev | s
 
 * [Sed](https://geekland.eu/uso-del-comando-sed-en-linux-y-unix-con-ejemplos/)
 
-*[Solution](https://github.com/PoolNovember2022/piscina42Nov22/blob/main/shell01/ex07/r_dwssap.sh)
+* [Solution](https://github.com/PoolNovember2022/piscina42Nov22/blob/main/shell01/ex07/r_dwssap.sh)
 
 ### EX08. 
 #### Exercise 08 : add_chelou
