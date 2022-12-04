@@ -1,5 +1,5 @@
 ### EX01
-*  Create and edit a new file named print_group.sh </p>
+*  1- Create and edit a new file named print_group.sh </p>
 $vim print_group.sh</p>
 
 ```
