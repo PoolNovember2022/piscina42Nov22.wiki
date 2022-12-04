@@ -172,7 +172,7 @@ cat /etc/passwd | sed '/^#/d' | awk "NR%2==0" | awk -F ":" '{print$1}' | rev | s
 |      gtaio luSnemf      | g | t | a | i | o |   | l | u | S | n | e | m | f | 
 
 2. As per sample provided, we have:  
-   * FT_NBR1= \'?"\"'\  -->  which is equal to 10321201 in base 5. 
+   * FT_NBR1= \\'?"\\"'\\  -->  which is equal to 10321201 in base 5. 
    * FT_NBR2= rcdmddd   -->  which is equal to 14120222 in base 5. 
 3. If we add both numerical values, 10321201<sub>5</sub>+ 14120222<sub>5</sub> = 24441423<sub>5</sub>
 4. Now it is necessary to convert the value in base 5 to a number whit a different base, 13 in our case.
