@@ -60,3 +60,17 @@ find . -type f -name "#*#" -print -delete -or -type f -name "*~" -print -delete
 #### Exercise 09 : Illusions, not tricks, Michael...  
 * Create a magic file called ft_magic that will be formatted appropriately to detect files of 42 file type, built with a "42" string at the 42nd byte.
 
+1. Create the magic file to fit into de exercise demands.
+2. **$vim ft_magic**. 
+
+```
+42 string 42 magic 42 number found`
+└┬┘└─┬──┘ └──┬───┘ └──────┬──────┘
+ │   │       │            └─── Message
+ │   │       └──────────────── Test
+ │   └──────────────────────── Type
+ └──────────────────────────── Offset
+```
+```
+41			string 42			42 file
+```
