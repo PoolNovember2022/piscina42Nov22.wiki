@@ -66,6 +66,13 @@ find . | wc -l | tr -d " "
 * Write a command line that displays your machine’s MAC addresses. Each address must be followed by a line break.
 
 1. `ifconfig` stands for "interface configuration." It is used to view and change the configuration of the network interfaces on your system. 
+2. Create and edit file **mac.sh**
+```
+#! /bin/sh
+ifconfig | grep ether | awk '{print$2}'
+```
+
+* awk - pattern-directed scanning and processing language
     
 
 
