@@ -1,4 +1,6 @@
-### EX01
+### EX01. 
+#### Exercise 01 : print_groups. 
+
 1. Create and edit a new file named **print_group.sh**. 
 $vim print_group.sh. 
 
