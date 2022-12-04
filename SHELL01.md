@@ -16,7 +16,9 @@ id -G -n $FT_USER | tr " " "," | tr -d "\n"
 
 
 
-### EX02
+### EX02. 
+#### Exercise 02 : find_sh. 
+
 
 1. Create and edit a new file named **find_sh.sh**. 
 $vim find_sh.sh.
@@ -26,16 +28,35 @@ $vim find_sh.sh.
 find . -type f -name "*.sh" -exec basename {} .sh \;
 ```
 
-### EX03
+### EX03. 
+#### Exercise 03 : count_files
 
-### EX04
 
-### EX05
 
-### EX06
+### EX04. 
+#### Exercise 04 : MAC. 
 
-### EX07
 
-### EX08
 
-### EX09
+### EX05. 
+#### Exercise 05 : Can you create it ?
+
+
+
+### EX06. 
+#### Exercise 06 : Skip
+
+
+
+
+### EX07. 
+#### Exercise 07 : r_dwssap
+
+
+### EX08. 
+#### Exercise 08 : add_chelou
+
+
+
+
+
