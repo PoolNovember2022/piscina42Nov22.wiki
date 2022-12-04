@@ -34,7 +34,7 @@ $cp a a1
 ```
 $patch a1 < sw.diff
 ```
-###NOTE: In case we are dealing with very large files, the use of the sw.diff could be more productive and faster when we need to create a new file with the updates.
+#### NOTE: In case we are dealing with very large files, the use of the sw.diff could be more productive and faster when we need to create a new file with the updates.
 
 
 ### EX08. 
