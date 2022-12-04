@@ -103,7 +103,7 @@ $ifconfig | grep ether | tr -d '[:blank:]' | tr -d 'ether'
 $echo -n 42 > \"\\\?\$\*\'MaRVin\'\*\$\?\\\"
 ```
 ##### Explanation
-* **Double your** \, like this: \\, so that your shell does not interpret the backslashes from your filename as escape characters.
+* **Double your** \ , like this: \\, so that your shell does not interpret the backslashes from your filename as escape characters.
 * **Escape** " and ', like this: \", \', so that your shell interprets the double quotes as part of the filename.
 * **Escape** $, like this: \$, otherwise your shell will think you're using [a variable](http://tldp.org/HOWTO/Bash-Prog-Intro-HOWTO-5.html).
 * **Escape** ? and *, like this: \?, \*, to prevent [filename expansion](https://www.gnu.org/software/bash/manual/html_node/Filename-Expansion.html).
