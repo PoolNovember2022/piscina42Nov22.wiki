@@ -26,4 +26,5 @@ $vim clean.
 ```
 find . -type f \( -name "#*#" -or -name  "*~" \) -print -delete
 ```
+2. [Solution](https://github.com/PoolNovember2022/piscina42Nov22/blob/main/shell00/ex08/clean)
 ### EX09. 
