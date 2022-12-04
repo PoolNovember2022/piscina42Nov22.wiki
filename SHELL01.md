@@ -138,14 +138,16 @@ NR = Count of line.
 ```
 #! /bin/sh
    **1 ->**        **2 ->**       **3 ->**            **4 ->**       **5 ->**     **6 ->**        **7 ->**         **8 ->**
-cat /etc/passwd | sed '/^#/d' | awk "NR%2==0" | awk -F ":" '{print$1}' | rev | short 
-
+cat /etc/passwd | sed '/^#/d' | awk "NR%2==0" | awk -F ":" '{print$1}' | rev | sort -r | sed -n "$FT_LINE1,$FT_LINE2 p" | tr '\n' ',' | sed 's:,:, :g' | sed 's:, $:.:' | tr -d '\n' 
 or
    **1 ->**        **2 ->**       **3 ->**            **4 ->**       **5 ->**     **6 ->**        **7 ->**         **8 ->**
 cat /etc/passwd | grep -v "#" | sed -n 'n;p' | cut -f 1 -d : | rev | sort -r | sed -n "$FT_LINE1,$FT_LINE2 p" | tr '\n' ',' | sed 's:,:, :g' | sed 's:, $:.:' | tr -d '\n'
 ```
 * grep -v "#" -> Selected lines are those not matching any of the specified patterns.
 * sed -n 'n;p' -> -**n** suppresses all output that isn't explicitly printed. **'p;n'** is the sed script to run on each input line. The semicolon is a separator between two commands, **p** and **n**. **p** prints the current line, without moving to the next line. **n** moves to the next line without printing anything.
+* sed -n "$FT_LINE1,$FT_LINE2 p" ->
+* sed 's:,:, :g' -> Replace the ',' between words -> foo,foo1 to foo, foo1.  
+* sed 's:, $:.:' -> Replace the las ',' for a '.'  -> foo, to foo.  
 
 * [Sed](https://geekland.eu/uso-del-comando-sed-en-linux-y-unix-con-ejemplos/)
 
