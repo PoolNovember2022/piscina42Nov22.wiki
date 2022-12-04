@@ -14,25 +14,15 @@
 
 ### EX07.
 ####  Exercise 07 : diff. 
-* Create a file b, so that:
+
+* This exercise requires the use of two shell command lines `diff` and `patch`. 
+* Furthermore, there is a folder named **resources** with two files in it: **a** and **b**. Those files are needed in order to finish the exercise.
+* The reason to work with those commands is to become familiar with them in order to check the files and see all the possible changes there have. Those changes are organized in a file created with the output of the diff command.
+* These output can be use to create the file that has been changed.
+* [There is a good explanation here.](https://www.pair.com/support/kb/paircloud-diff-and-patch/)
 
 
-			
 
-%>cat -e a
---
-STARWARS$
-Episode IV, A NEW HOPE It is a period of civil war.$
-$
-Rebel spaceships, striking from a hidden base, have won their first victory against the evil
-      Galactic Empire.$
-During the battle, Rebel spies managed to steal secret plans to the Empires ultimate weapon, the
-      DEATH STAR,$ 
-an armored space station with enough power to destroy an entire planet.$
-$ 
-Pursued by the Empires sinister agents, Princess Leia races home aboard her starship, custodian of
-      the stolen plans that can save her people and restore freedom to the galaxy...$ 
-$
 
 
 ### EX08. 
