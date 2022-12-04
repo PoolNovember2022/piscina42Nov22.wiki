@@ -1,12 +1,37 @@
 ### EX00. 
 
+
+
 ### EX01. 
+
+
 
 ### EX02. 
 
+
+
+
 ### EX03. 
 
+
+
+
 ### EX04. 
+#### Exercise 04 : midLS
+
+* In a midLS file, place the command line that will list all files and directories in your current directory (except for hidden files or any file that starts by a dot - yes, that includes double-dots), separated by a comma, by order of modification date. Make sure the directory’s names are followed by a slash character.
+
+1. Create and edit the file. 
+```
+$vim midLS
+```
+2. Edit the file. 
+```
+ls -ptm
+```
+* -p      Write a slash (`/') after each filename if that file is a directory. 
+* -t      Sort by time modified (most recently modified first) before sorting the operands by lexicographical order. 
+* -m      Stream output format; list files across the page, separated by commas. 
 
 ### EX05.
 ####  Exercise 05 : GiT commit. 
