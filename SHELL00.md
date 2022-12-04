@@ -1,10 +1,19 @@
-### [EX00](https://github.com/PoolNovember2022/piscina42Nov22/wiki/EX00)
-### [EX01](https://github.com/PoolNovember2022/piscina42Nov22/wiki/EX01)
-### [EX02](https://github.com/PoolNovember2022/piscina42Nov22/wiki/EX02)
-### [EX03](https://github.com/PoolNovember2022/piscina42Nov22/wiki/EX03)
-### [EX04](https://github.com/PoolNovember2022/piscina42Nov22/wiki/EX04)
-### [EX05](https://github.com/PoolNovember2022/piscina42Nov22/wiki/EX05)
-### [EX06](https://github.com/PoolNovember2022/piscina42Nov22/wiki/EX06)
-### [EX07](https://github.com/PoolNovember2022/piscina42Nov22/wiki/EX07)
-### [EX08](https://github.com/PoolNovember2022/piscina42Nov22/wiki/EX08)
-### [EX09](https://github.com/PoolNovember2022/piscina42Nov22/wiki/EX09)
+### EX00
+
+### EX01
+
+### EX02
+
+### EX03
+
+### EX04
+
+### EX05
+
+### EX06
+
+### EX07
+
+### EX08
+
+### EX09
