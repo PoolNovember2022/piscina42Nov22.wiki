@@ -1,10 +1,10 @@
 ### EX01
 print.group.sh</p>
 
-'''
+```
 #! /bin/sh</p>
 id -G -n $FT_USER | tr " " "," | tr -d "\n" </p>
-'''
+```
 
 1- Create the environment variable FT_USER=demon </p>
 2- Check the value of the variable -> $echo $FT_USER </p>
