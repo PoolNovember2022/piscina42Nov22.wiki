@@ -65,6 +65,9 @@ find . | wc -l | tr -d " "
 #### Exercise 04 : MAC. 
 * Write a command line that displays your machine’s MAC addresses. Each address must be followed by a line break.
 
+1. `ifconfig` stands for "interface configuration." It is used to view and change the configuration of the network interfaces on your system. 
+    
+
 
 
 ### EX05. 
