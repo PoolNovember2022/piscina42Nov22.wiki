@@ -96,8 +96,17 @@ $ifconfig | grep ether | tr -d '[:blank:]' | tr -d 'ether'
 
 ### EX05. 
 #### Exercise 05 : Can you create it ?
+* Create a file containing only "42", and NOTHING else. 
 
-
+1. Created and edit the file **"\?$*’MaRViN’*$?\"**
+```
+$echo -n 42 > \"\\\?\$\*\'MaRVin\'\*\$\?\\\"
+```
+##### Explanation
+* **Double your** \, like this: \\, so that your shell does not interpret the backslashes from your filename as escape characters.
+* **Escape** " and ', like this: \", \', so that your shell interprets the double quotes as part of the filename.
+* **Escape** $, like this: \$, otherwise your shell will think you're using [a variable](http://tldp.org/HOWTO/Bash-Prog-Intro-HOWTO-5.html).
+* **Escape** ? and *, like this: \?, \*, to prevent [filename expansion](https://www.gnu.org/software/bash/manual/html_node/Filename-Expansion.html).
 
 ### EX06. 
 #### Exercise 06 : Skip
