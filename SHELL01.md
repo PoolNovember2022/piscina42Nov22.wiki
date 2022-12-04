@@ -145,7 +145,7 @@ cat /etc/passwd | grep -v "#" | sed -n 'n;p' | cut -f 1 -d : | rev | sort -r | s
 ```
 * grep -v "#" -> Selected lines are those not matching any of the specified patterns.
 * sed -n 'n;p' -> -**n** suppresses all output that isn't explicitly printed. **'p;n'** is the sed script to run on each input line. The semicolon is a separator between two commands, **p** and **n**. **p** prints the current line, without moving to the next line. **n** moves to the next line without printing anything.
-* sed -n "$FT_LINE1,$FT_LINE2 p" ->
+* sed -n "$FT_LINE1,$FT_LINE2 p" -> Print all the lines between both values. Note: Be sure to declare and assigned both variables. 
 * sed 's:,:, :g' -> Replace the ',' between words -> foo,foo1 to foo, foo1.  
 * sed 's:, $:.:' -> Replace the las ',' for a '.'  -> foo, to foo.  
 
