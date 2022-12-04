@@ -132,7 +132,7 @@ NR = Count of line.
 ### EX07. 
 #### Exercise 07 : r_dwssap
 
-* Write a command line that displays the output of a `cat /etc/passwd` command, removing comments, every other line starting from the second line, reversing each lo- gin, sorted in reverse alphabetical order, and keeping only logins between FT_LINE1 and FT_LINE2 included, and they must separated by ", " (without quotation marks), and the output must end with a ".".  
+* Write a command line that displays the output of a >  `cat /etc/passwd` command, removing comments, every other line starting from the second line, reversing each lo- gin, sorted in reverse alphabetical order, and keeping only logins between FT_LINE1 and FT_LINE2 included, and they must separated by ", " (without quotation marks), and the output must end with a ".".  
 1. Created and edit file **r_dwssap.sh**.  
 2. Editing file
 ```
