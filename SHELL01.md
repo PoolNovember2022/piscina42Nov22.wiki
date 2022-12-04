@@ -2,8 +2,9 @@
 #### Exercise 01 : print_groups. 
 
 1. Create and edit a new file named **print_group.sh**. 
+```
 $vim print_group.sh. 
-
+```
 ```
 #! /bin/sh 
 id -G -n $FT_USER | tr " " "," | tr -d "\n" 
