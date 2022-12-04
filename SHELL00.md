@@ -22,13 +22,19 @@
 * Check this link for more information. [ here.](https://www.pair.com/support/kb/paircloud-diff-and-patch/)
 
 #### Steps
-1. Get teh diference between both files **a** and **b**.
+1. Get the difference between both files **a** and **b**.
 ```
 $diff a b > sw.diff
 ```
-
-
-
+2. Create a copy of the file **a** to **a1**.
+```
+$cp a a1
+```
+3. Build a parched file **a1** using the **sw.diff** file.
+```
+$patch a1 < sw.diff
+```
+####NOTE: In case we are dealing with very large files, the use of the sw.diff could be more productive and faster when we need to create a new file with the updates.
 
 
 ### EX08. 
