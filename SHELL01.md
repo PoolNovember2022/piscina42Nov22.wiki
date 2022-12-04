@@ -159,6 +159,28 @@ cat /etc/passwd | sed '/^#/d' | awk "NR%2==0" | awk -F ":" '{print$1}' | rev | s
 ### EX08. 
 #### Exercise 08 : add_chelou
 
+* Write a command line that takes numbers from variables FT_NBR1, in ’\"?! base, and FT_NBR2, in mrdoc base, and displays the sum of both in gtaio luSnemf base.
+
+#### Table of bases
+
+|          Base           | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | A | B | C |
+|:-----------------------:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|          '\"?!          | ' | \ | " | ? | ! |   |   |   |   |   |   |   |   |
+|          mrdoc          | m | r | d | o | c |   |   |   |   |   |   |   |   |
+|      gtaio luSnemf      | g | t | a | i | o |   | l | u | S | n | e | m | f | 
+
+
+
+1. It is need to translate all the bases in numbers. We have three bases: 
+
+
+1. Created and edit file **add_chelou.sh**.  
+2. Editing file
+```
+
+
+```
+
 
 
 
