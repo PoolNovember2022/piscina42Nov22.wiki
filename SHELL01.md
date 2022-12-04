@@ -29,6 +29,8 @@ $vim find_sh.sh.
 ```
 #! /bin/sh
 find . -type f -name "*.sh" -exec basename {} .sh \;
+or
+$find . -type f -name "*.sh" -exec basename -s .sh {} \;
 ```
 * find everything type files whit an extension of .sh. 
 * -exec utility [argument ...] ;
