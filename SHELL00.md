@@ -62,7 +62,9 @@ find . -type f -name "#*#" -print -delete -or -type f -name "*~" -print -delete
 
 1. Create the magic file to fit into de exercise demands.
 2. **$vim ft_magic**. 
-
+```
+41			string 42			42 file
+```
 ```
 42 string 42 magic 42 number found`
 └┬┘└─┬──┘ └──┬───┘ └──────┬──────┘
@@ -71,6 +73,11 @@ find . -type f -name "#*#" -print -delete -or -type f -name "*~" -print -delete
  │   └──────────────────────── Type
  └──────────────────────────── Offset
 ```
+3. Create a file to check if the magic file would works properly. It is possible do it whit python. 
 ```
-41			string 42			42 file
+$echo -n $(python -c 'print "@"*41 + "42') > testing_magic 
 ```
+4. Now it is use the command **file** to check the file that we have just created.
+```
+$file -m ft_magic testing_magic
+``` 
