@@ -1,10 +1,10 @@
 ### EX01
-1. Create and edit a new file named **print_group.sh** </p>
-$vim print_group.sh</p>
+1. Create and edit a new file named **print_group.sh**. 
+$vim print_group.sh. 
 
 ```
-#! /bin/sh</p>
-id -G -n $FT_USER | tr " " "," | tr -d "\n" </p>
+#! /bin/sh. 
+id -G -n $FT_USER | tr " " "," | tr -d "\n" </p>. 
 ```
 
 2. Create the environment variable FT_USER=demon </p>
