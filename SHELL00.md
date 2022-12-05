@@ -10,11 +10,46 @@
 ### EX02. 
 #### Exercise 02 : Oh yeah, mooore...
 
-1. Simlimk. 
-2. Link. 
+1. Create all folder and files. 
+```
+$mkdir test0 test2
+$touch test1 test3 test4 test5
+```
+2. Create a symbolic link between a file test6 ----> test0 (folder)
+```
+$ln -s test0 test6
+```
+* -s Create a symbolic link.
 
+3. Create hard link in test3 test5. 
+```
+$ ln -f test3 test5
+```
+4. Modify all permisions.
+```
+$chmod 715 test0
+$chmod 714 test1
+$chmod 504 test2
+$chmod 404 test3
+$chmod 641 test4
+$chmod 404 test5
+$chmod -h 777 test6
+```
+5. Update all Dates. 
+```
+$touch -t '202206012047' test0
+$touch -t '202206012146' test1
+$touch -t '202206012245' test2
+$touch -t '202206012344' test3
+$touch -t '202206012343' test4
+$touch -t '202206012344' test5
+$touch -h -t '202206012220' test6
+```
+6. Finally we need to create the tar file. 
+```
+$ tar -cf exo.tar
 
-
+* 
 
 ### EX03. 
 #### Exercise 03 : SSH me!
@@ -130,7 +165,7 @@ find . -type f -name "#*#" -print -delete -or -type f -name "*~" -print -delete
 ```
 3. Create a file to check if the magic file would works properly. It is possible do it whit python. 
 ```
-$echo -n $(python -c 'print "@"*41 + "42') > testing_magic 
+$echo -n $(python -c 'print "@"*41 + "42"') > testing_magic 
 ```
 4. Now it is use the command **file** to check the file that we have just created.
 ```
