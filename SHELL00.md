@@ -49,7 +49,7 @@ $touch -h -t '202206012220' test6
 ```
 $ tar -cf exo.tar
 
-* 
+* [Solution](https://github.com/PoolNovember2022/piscina42Nov22/tree/main/shell00/ex02)
 
 ### EX03. 
 #### Exercise 03 : SSH me!
