@@ -48,6 +48,7 @@ $touch -h -t '202206012220' test6
 6. Finally we need to create the tar file. 
 ```
 $ tar -cf exo.tar
+```
 
 * [Solution](https://github.com/PoolNovember2022/piscina42Nov22/tree/main/shell00/ex02)
 
