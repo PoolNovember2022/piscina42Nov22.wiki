@@ -100,7 +100,7 @@ $ifconfig | grep ether | tr -d '[:blank:]' | tr -d 'ether'
 
 1. Created and edit the file **"\?$*’MaRViN’*$?\"**
 ```
-$echo -n 42 > \"\\\?\$\*\'MaRVin\'\*\$\?\\\"
+$echo -n 42 > \"\\\?\$\*\'MaRViN\'\*\$\?\\\"
 ```
 ##### Explanation
 * **Double your** \ , like this: \\, so that your shell does not interpret the backslashes from your filename as escape characters.
